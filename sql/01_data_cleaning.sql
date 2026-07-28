@@ -112,7 +112,6 @@ SET t1.industry = t2.industry
 WHERE t1.industry IS NULL
   AND t2.industry IS NOT NULL;
 
-
 -- =============================================================================
 -- STEP 6: Final Schema Cleanup
 -- Business Purpose: Drop operational metadata columns used during processing
@@ -125,4 +124,3 @@ DROP COLUMN row_num;
 -- Verification of final clean dataset state
 SELECT * 
 FROM layoffs_staging2;
-

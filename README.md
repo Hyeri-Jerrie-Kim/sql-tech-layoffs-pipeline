@@ -51,9 +51,7 @@ An end-to-end SQL data pipeline designed to clean, transform, and analyze global
 
 ## 📁 Repository Structure
 
-Plaintext
-
-```
+```Plaintext
 .
 ├── data/
 │   └── raw_layoffs.csv                   # Raw tech layoff records (2020 - 2023)
@@ -77,11 +75,9 @@ Plaintext
 
 1. **Clone the Repository:**
     
-    Bash
-    
-    ```
-    git clone [https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git)
-    cd YOUR_REPOSITORY_NAME
+    ```bash
+    git clone https://github.com/Hyeri-Jerrie-Kim/tech-layoffs-sql-pipeline.git
+    cd tech-layoffs-sql-pipeline
     ```
     
 2. **Import Raw Data:**
@@ -92,9 +88,7 @@ Plaintext
         
 3. **Execute SQL Pipeline (Single Command):**
     
-    Bash
-    
-    ```
+    ```bash
     mysql -u root -p layoffs_db < sql/01_data_cleaning.sql && mysql -u root -p layoffs_db < sql/02_exploratory_data_analysis.sql
     ```
     
@@ -104,5 +98,5 @@ Plaintext
 
 * **Author:** Hyeri Kim
 * **LinkedIn:** [linkedin.com/in/hyerikim-ds](www.linkedin.com/in/hyerikim-ds)
-* **Portfolio / GitHub:** [github.com/Hyeri-Jerrie-Kim](https://github.com/Hyeri-Jerrie-Kim)
+* **GitHub:** [github.com/Hyeri-Jerrie-Kim](https://github.com/Hyeri-Jerrie-Kim)
     
